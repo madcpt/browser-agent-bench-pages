@@ -32,6 +32,34 @@
     '交互预览 · 复用评测 UI，状态仅保存在本机。非正式评测、不生成成绩。嵌入框架在此同源运行，跨域边界需本地双端口环境。':'Interactive preview · Shared evaluation UI; state stays on this device. Unscored. Frames here are same-origin; cross-origin boundaries require the local dual-port environment.',
     '重置本任务':'Reset this task'
   };
+  Object.assign(en, {
+  "ego browser、BrowserSkill、Kitesurf 与 CloakBrowser 的本地浏览器 Agent 实测对比：任务完成质量、Token 效率与可调整的综合评分。": "A local browser-agent comparison of ego browser, BrowserSkill, Kitesurf and CloakBrowser: task quality, token efficiency and adjustable scores.",
+  "ego browser、BrowserSkill、Kitesurf 与 CloakBrowser 的同题实测。把任务完成质量和 Token 效率放在一起看，权重由你决定。": "The same tasks for ego browser, BrowserSkill, Kitesurf and CloakBrowser. Compare task quality with token efficiency, using weights you choose.",
+  "四种工具，一套标尺。": "Four tools. One yardstick.",
+  "认识四种工具。": "Meet the four tools.",
+  "CloakBrowser：UI 22/22 通过，但 4 项存在调用重叠；不代表完全符合协议。": "CloakBrowser: 22/22 UI passes, with overlapping calls in 4 tasks; not an unqualified protocol-compliant result.",
+  "基于 Chromium 的浏览器 SDK；本次通过官方 Puppeteer 启动接口和自定义 CLI/CDP 适配器运行。SDK 0.7.3，浏览器构建 156.0.8078.47.1，显示窗口模式，humanize 关闭。": "A Chromium browser SDK, tested through its official Puppeteer launcher and a custom CLI/CDP adapter. SDK 0.7.3, browser build 156.0.8078.47.1, headed, humanize disabled.",
+  "总消耗与耗时，不只看中位数。": "Total usage and time, beyond medians.",
+  "18 项功能 + 4 项验证": "18 functional + 4 verification tasks",
+  "全部 22 个有效评测的累计指标": "Cumulative metrics across all 22 valid evaluations",
+  "工具 / 日期": "Tool / date",
+  "UI 通过": "UI passes",
+  "总 Token": "Total tokens",
+  "CLI 秒": "CLI seconds",
+  "任务分钟": "Task minutes",
+  "耗时为逐次任务或调用的合计，不是整批经过时间。历史三工具混合串行和并行；CloakBrowser 串行运行，日期也不同，不构成受控速度排名。": "Times are summed per-attempt or per-call values, not batch elapsed time. The historical tools mixed serial and parallel runs; CloakBrowser ran serially on a different date. This is not a controlled speed ranking.",
+  "Token 拆分与模型工具运行时间": "Token breakdown and agent tool runtime",
+  "非缓存输入": "Uncached input",
+  "Agent 工具秒": "Agent tool seconds",
+  "CloakBrowser 另有 2 次额度中断：649,005 Token。包含中断的全部 24 次尝试共消耗 26,505,330 Token，不含安装和可用性探测。": "CloakBrowser also had 2 quota interruptions consuming 649,005 tokens. All 24 benchmark attempts used 26,505,330 tokens, excluding installation and availability probes.",
+  "bsk CLI 0.5.0 / 扩展 0.4.2 存在协议差异；Kitesurf 与 CloakBrowser 使用自定义 CDP 适配器，浏览器版本和视口也不同。": "bsk CLI 0.5.0 / extension 0.4.2 have a protocol mismatch. Kitesurf and CloakBrowser use custom CDP adapters; browser versions and viewports also differ.",
+  "CloakBrowser 有 4 项调用重叠。": "CloakBrowser has overlapping calls in 4 tasks.",
+  "cap-10-editors、combo-4、journey-1、journey-2 中存在未等待前一浏览器调用结束就发起后续调用的情况，违反串行调用提示约束。UI 判分 22/22；其余 18 项未发现调用重叠。历史三工具未做同等重叠审计，不能据此比较协议符合率。": "In cap-10-editors, combo-4, journey-1 and journey-2, later browser calls began before earlier calls ended, violating the sequential-call instruction. UI grading passed 22/22; the other 18 tasks had no observed overlaps. Historical tools have not had the same overlap audit, so protocol compliance cannot be compared.",
+  "工具本身以外的差异。": "Differences beyond the browser engine.",
+  "CloakBrowser 是 2026-11-30 的自定义 Agent 工具栈实验，其他三工具为 2026-11-16；测试的是完整工具栈，不是单独浏览器引擎。": "CloakBrowser is a custom agent-stack experiment from 2026-11-30; the other tools were tested on 2026-11-16. This compares complete tool stacks, not isolated browser engines.",
+  "54 + 2 条额度中断记录单独保存。": "54 historical + 2 CloakBrowser quota interruptions are retained separately.",
+  "请启用 JavaScript 查看四工具交互榜单；评分权重可调，CloakBrowser 的协议备注请见上文。": "Enable JavaScript for the four-tool interactive leaderboard and adjustable scores. Read the CloakBrowser protocol caveat above."
+});
   const originals = new WeakMap(), attributes = new WeakMap();
   let lang;
   try { lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('bab-language') || 'zh'; } catch { lang = 'zh'; }

@@ -4,7 +4,15 @@
 
 [Open the live site](https://madcpt.github.io/browser-agent-bench-pages/?lang=en)
 
-A standalone GitHub Pages presentation of the 2026-11-16 benchmark snapshot. Contains page assets, three tool-level aggregates, and generated public task definitions / UI previews. No per-attempt results, raw sessions, credentials or grader implementation are included.
+A standalone GitHub Pages presentation of the 2026-11-16 and 2026-11-30 benchmark snapshots. Contains page assets, four tool-level aggregates, and generated public task definitions / UI previews. No per-attempt results, raw sessions, credentials or grader implementation are included.
+
+## Latest addition: CloakBrowser (2026-11-30)
+
+CloakBrowser SDK 0.7.3 / browser build 156.0.8078.47.1, through a custom CLI/CDP adapter: 18/18 functional UI passes and 4/4 official Turnstile test-mode passes. All 22 valid tasks used 25,856,325 tokens, 502 model outputs, 480 agent tool calls and 1,570 browser CLI calls. Two quota interruptions consumed another 649,005 tokens and are excluded from scores.
+
+**Protocol caveat:** four tasks (`cap-10-editors`, `combo-4`, `journey-1`, `journey-2`) overlapped browser calls despite the sequential-call instruction. Treat UI grading and protocol compliance separately. Historical tools have not had the same overlap audit. CloakBrowser ran serially on a later date; timings and custom tool stacks are not controlled engine comparisons. Every task has one repetition.
+
+Only reviewed tool-level aggregates are published. The complete evaluation source repository remains private; this public repository contains the scorecard, task definitions and interactive previews, not the full grader or original logs.
 
 ## Language selection
 
@@ -24,7 +32,7 @@ GitHub Settings → Pages → Deploy from a branch → `main` / `(root)`. `.noje
 
 ## Update
 
-Edit the three explicitly reviewed aggregate records at the start of `app.js` and the snapshot date/conditions in `index.html`. Preserve component-bucket denominators and token categories. Do not copy raw logs or the removed `results/` tree into this repository.
+Edit the four explicitly reviewed aggregate records at the start of `app.js` and the snapshot date/conditions in `index.html`. Preserve component-bucket denominators and token categories. Do not copy raw logs or the removed `results/` tree into this repository.
 
 Default quality = singles 40% + combinations 30% + journeys 30%. Token value = quality per weighted token, normalized to the best observed stack = 100. Composite = quality 80% + token value 20%. Turnstile official test modes are separate. These are exploratory, single-repetition scores, not monetary prices or a stable leaderboard.
 
