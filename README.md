@@ -4,7 +4,7 @@
 
 [Open the live site](https://madcpt.github.io/browser-agent-bench-pages/?lang=en)
 
-A standalone GitHub Pages presentation of the 2026-11-16 and 2026-11-30 benchmark snapshots. Contains page assets, four tool-level aggregates, and generated public task definitions / UI previews. No per-attempt results, raw sessions, credentials or grader implementation are included.
+A standalone GitHub Pages presentation of the 2026-11-16 and 2026-11-30 benchmark snapshots. Contains page assets, four tool-level aggregates, and generated public task definitions / UI previews. No historical per-attempt results, raw sessions or credentials are included.
 
 ## Latest addition: CloakBrowser (2026-11-30)
 
@@ -22,6 +22,12 @@ The leaderboard, tool profiles, methodology, task titles and task instructions a
 
 Page translations live in `i18n.js`; Chinese task translations are in `task-translations.zh.json`. English task instructions are exported from the original manifests.
 
+## Browser self-check
+
+[Start the 12-stage journey](https://madcpt.github.io/browser-agent-bench-pages/demo/lab.html?task=journey-1&mode=verify). Complete the stages and click **Submit for grading**. The page applies the shared capability grader to the saved state and returns a pass/fail verdict, percentage of stages passed, check counts, elapsed time and workflow event counts. Read the result in the UI or parse the JSON from `#verification-result-json`. The result is frozen for that attempt and survives reloads in the same tab. Use **Start new attempt** to reset it.
+
+This is a browser self-check. State is stored in the tab, embedded frames use the same origin, and save failures are simulated. Turnstile server grading and provider telemetry require the original runner.
+
 ## Preview
 
 Serve this directory with any static server, for example `python3 -m http.server 4189 --bind 127.0.0.1`, and open the root URL. There are no build dependencies, analytics or external asset requests.
@@ -38,7 +44,7 @@ Default quality = singles 40% + combinations 30% + journeys 30%. Token value = q
 
 ## Shared task previews
 
-`task-catalog.json` and `demo/assets/` are generated from the original benchmark's task manifests, public stage briefs and React components. They contain no evaluation records or grader implementation. Each task has a deep link at `#task=<id>` and a full preview at `demo/lab.html?task=<id>`.
+`task-catalog.json` and `demo/assets/` are generated from the original benchmark's task manifests, public stage briefs and React components. They contain no historical evaluation records. The verification bundle includes the shared capability grader. Each task has a deep link at `#task=<id>` and a full preview at `demo/lab.html?task=<id>`.
 
 Regenerate from the local benchmark checkout (with its existing build dependencies installed):
 

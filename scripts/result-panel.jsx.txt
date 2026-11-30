@@ -1,0 +1,48 @@
+function VerificationResult({ initialResult }) {
+  const [result, setResult] = useState(initialResult);
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+  const submit = async () => {
+    setBusy(true);
+    setError('');
+    try {
+      setResult(await api('/grade'));
+    } catch (error) {
+      setError(error.message);
+    } finally {
+      setBusy(false);
+    }
+  };
+  const download = () => {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(result, null, 2)], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = result.task + '-' + result.run_id + '.json';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  return <section aria-labelledby="verification-heading">
+    <h2 id="verification-heading">Browser verification / 网页判分</h2>
+    <p>Local self-check / 本地自测</p>
+    {error && <p role="alert">{error}</p>}
+    {!result ? <button type="button" disabled={busy} onClick={submit}>Submit for grading / 提交判分</button> :
+      <div id="verification-result" data-status={result.passed ? 'passed' : 'failed'}>
+        <p role="status">
+          {result.passed ? 'Passed / 通过' : 'Failed / 未通过'} · {result.score_percent}% · {result.passed_stages}/{result.total_stages} stages · {result.passed_checks}/{result.total_checks} checks · {(result.elapsed_ms / 1000).toFixed(1)} s
+        </p>
+        <p>Task version {result.version} · Grader {result.grader_version}</p>
+        <p>Draft saves / 草稿保存 {result.workflow_events.drafts_saved} · Report downloads / 报告下载 {result.workflow_events.report_downloads} · Simulated faults / 模拟故障 {result.workflow_events.simulated_save_faults} · State checks / 状态核对 {result.workflow_events.reconciliations}</p>
+        <ol>
+          {result.stages.map((stage, index) => <li key={index}>
+            {stage.module} · {stage.passed ? 'Pass' : 'Fail'}
+            {!stage.passed && <ul>{stage.checks.filter(check => !check.passed).map(check => <li key={check.name}>{check.name}</li>)}</ul>}
+          </li>)}
+        </ol>
+        <details>
+          <summary>Machine-readable result / JSON 结果</summary>
+          <pre id="verification-result-json" style={{overflowWrap:'anywhere', whiteSpace:'pre-wrap'}}>{JSON.stringify(result, null, 2)}</pre>
+        </details>
+        <button type="button" onClick={download}>Download result JSON / 下载结果</button>
+      </div>}
+  </section>;
+}

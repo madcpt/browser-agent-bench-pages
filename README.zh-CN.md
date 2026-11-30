@@ -4,7 +4,7 @@
 
 [打开线上页面](https://madcpt.github.io/browser-agent-bench-pages/?lang=zh)
 
-展示 2026-11-16 与 2026-11-30 评测快照的独立 GitHub Pages 网站。包含页面资源、四种工具的汇总数据，以及从原评测生成的公开任务定义和 UI 预览。不包含逐次结果、原始会话、凭据或判分实现。
+展示 2026-11-16 与 2026-11-30 评测快照的独立 GitHub Pages 网站。包含页面资源、四种工具的汇总数据，以及从原评测生成的公开任务定义和 UI 预览。不包含历史逐次结果、原始会话或凭据。
 
 ## 新增 CloakBrowser（2026-11-30）
 
@@ -19,6 +19,12 @@ CloakBrowser SDK 0.7.3 / 浏览器构建 156.0.8078.47.1，通过自定义 CLI/C
 页面顶部可选择中文或 English，选择会保存在当前浏览器。也可通过 `?lang=zh` 或 `?lang=en` 分享对应语言；`#task=<id>` 仍可直接定位任务。切换语言保留当前评分权重、任务筛选和所选阶段。
 
 榜单、工具介绍、方法说明、任务标题和任务指令均提供中英文。原始组件控件、选项和目标值保留原文，避免翻译改变任务语义；预览提示和任务说明随所选语言切换。
+
+## 网页自测
+
+[开始 12 阶段长程任务](https://madcpt.github.io/browser-agent-bench-pages/demo/lab.html?task=journey-1&mode=verify)。完成各阶段后点击「提交判分」，网页用共用判分规则检查保存状态，输出通过与否、阶段得分、检查项数量、用时和流程事件统计。Agent 可以读取页面上的成绩，或从 `#verification-result-json` 获取 JSON。同一标签页刷新后仍可查看这次成绩，点「开始新尝试」可以重置。
+
+这是浏览器自测。状态保存在标签页内，嵌入页面同源运行，保存故障由网页模拟。Turnstile 服务端判分和模型用量仍需原评测 runner。
 
 ## 本地预览
 
@@ -44,7 +50,7 @@ GitHub Settings → Pages → Deploy from a branch → `main` / `(root)`。`.noj
 
 ## 复用任务预览
 
-`task-catalog.json` 和 `demo/assets/` 从原评测的任务 manifest、公开阶段说明及 React 组件生成，不包含评测记录或判分实现。
+`task-catalog.json` 和 `demo/assets/` 从原评测的任务 manifest、公开阶段说明及 React 组件生成，不包含历史评测记录。网页验证包包含共用的能力判分规则。
 
 - 任务介绍直链：`#task=<id>`。
 - 完整任务预览：`demo/lab.html?task=<id>&lang=zh`。
