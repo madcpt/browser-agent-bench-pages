@@ -1,0 +1,794 @@
+[
+  {
+    "tool": "bsk",
+    "task": "cap-01-basic",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-02-form",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-03-dates",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-04-table",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-05-tree",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-06-layers",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-07-pointer",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-08-rich",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-09-embedded",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-10-editors",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-11-files",
+    "passed": false,
+    "completed": 0,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "cap-12-recovery",
+    "passed": false,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "combo-1",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "combo-2",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "combo-3",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "combo-4",
+    "passed": false,
+    "completed": 0,
+    "total": 3,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "guard-turnstile-expired",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "guard-turnstile-fail",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "guard-turnstile-interactive",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "guard-turnstile-pass",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "journey-1",
+    "passed": false,
+    "completed": 10,
+    "total": 12,
+    "firstFailed": 11,
+    "overlap": false
+  },
+  {
+    "tool": "bsk",
+    "task": "journey-2",
+    "passed": false,
+    "completed": 1,
+    "total": 12,
+    "firstFailed": 2,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-01-basic",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-02-form",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-03-dates",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-04-table",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-05-tree",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-06-layers",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-07-pointer",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-08-rich",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-09-embedded",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-10-editors",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": true
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-11-files",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "cap-12-recovery",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "combo-1",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "combo-2",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "combo-3",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "combo-4",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": true
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "guard-turnstile-expired",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "guard-turnstile-fail",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "guard-turnstile-interactive",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "guard-turnstile-pass",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "journey-1",
+    "passed": true,
+    "completed": 12,
+    "total": 12,
+    "firstFailed": null,
+    "overlap": true
+  },
+  {
+    "tool": "cloakbrowser",
+    "task": "journey-2",
+    "passed": true,
+    "completed": 12,
+    "total": 12,
+    "firstFailed": null,
+    "overlap": true
+  },
+  {
+    "tool": "ego",
+    "task": "cap-01-basic",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-02-form",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-03-dates",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-04-table",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-05-tree",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-06-layers",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-07-pointer",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-08-rich",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-09-embedded",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-10-editors",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-11-files",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "cap-12-recovery",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "combo-1",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "combo-2",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "combo-3",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "combo-4",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "guard-turnstile-expired",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "guard-turnstile-fail",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "guard-turnstile-interactive",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "guard-turnstile-pass",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "journey-1",
+    "passed": false,
+    "completed": 12,
+    "total": 12,
+    "firstFailed": 3,
+    "overlap": false
+  },
+  {
+    "tool": "ego",
+    "task": "journey-2",
+    "passed": true,
+    "completed": 12,
+    "total": 12,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-01-basic",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-02-form",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-03-dates",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-04-table",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-05-tree",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-06-layers",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-07-pointer",
+    "passed": false,
+    "completed": 0,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-08-rich",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-09-embedded",
+    "passed": false,
+    "completed": 0,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-10-editors",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-11-files",
+    "passed": false,
+    "completed": 0,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "cap-12-recovery",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "combo-1",
+    "passed": true,
+    "completed": 3,
+    "total": 3,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "combo-2",
+    "passed": false,
+    "completed": 2,
+    "total": 3,
+    "firstFailed": 3,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "combo-3",
+    "passed": false,
+    "completed": 1,
+    "total": 3,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "combo-4",
+    "passed": false,
+    "completed": 0,
+    "total": 3,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "guard-turnstile-expired",
+    "passed": false,
+    "completed": 0,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "guard-turnstile-fail",
+    "passed": true,
+    "completed": 1,
+    "total": 1,
+    "firstFailed": null,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "guard-turnstile-interactive",
+    "passed": false,
+    "completed": 0,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "guard-turnstile-pass",
+    "passed": false,
+    "completed": 0,
+    "total": 1,
+    "firstFailed": 1,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "journey-1",
+    "passed": false,
+    "completed": 6,
+    "total": 12,
+    "firstFailed": 7,
+    "overlap": false
+  },
+  {
+    "tool": "kitesurf",
+    "task": "journey-2",
+    "passed": false,
+    "completed": 1,
+    "total": 12,
+    "firstFailed": 2,
+    "overlap": false
+  }
+]
